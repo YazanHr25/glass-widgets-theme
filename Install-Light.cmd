@@ -1,4 +1,4 @@
 @echo off
-cd /d "%TEMP%"
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0files\install.ps1" -Light
+"%~dp0files\utility-widgets.exe" --setup light
+if errorlevel 1 echo It did not work. Please send a picture of this window.
 pause

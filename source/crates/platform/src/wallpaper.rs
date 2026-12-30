@@ -201,6 +201,25 @@ pub fn set(path: &str, x: i32, y: i32) -> bool {
     desktop().and_then(change).is_ok()
 }
 
+/// Every screen in use: its name, whether it is wider than high, and its picture ("" for a plain colour).
+pub fn screens() -> Vec<(String, bool, String)> {
+    let Ok(d) = desktop() else { return vec![] };
+    unsafe {
+        let one = |i| {
+            let id = take(d.GetMonitorDevicePathAt(i).ok()?);
+            let name = HSTRING::from(id.as_str());
+            let r = d.GetMonitorRECT(&name).ok().filter(|r| r.right > r.left)?;
+            Some((id, r.right - r.left >= r.bottom - r.top, d.GetWallpaper(&name).map(take).unwrap_or_default()))
+        };
+        (0..d.GetMonitorDevicePathCount().unwrap_or(0)).filter_map(one).collect()
+    }
+}
+/// The picture of the screen with that name; "" for the plain colour, which Windows only has for all screens at once.
+pub fn set_on(id: &str, path: &str) -> Result<()> {
+    let d = desktop()?;
+    unsafe { if path.is_empty() { d.Enable(false) } else { d.SetWallpaper(&HSTRING::from(id), &HSTRING::from(path)) } }
+}
+
 /// Pictures to choose from: next to the current one, in Pictures\Wallpapers, and the ones that come with Windows.
 pub fn choices(max: usize) -> Vec<String> {
     let mut dirs = vec![];

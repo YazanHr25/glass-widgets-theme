@@ -14,11 +14,13 @@
 
 ما بدو صلاحيات Administrator، وما بينزّل شي من الإنترنت.
 
-**رسالة Windows:** البرنامج مو موقّع (ما إله شهادة مدفوعة)، فممكن Windows يحذّرك أول مرة. المنصّب بيتأكد إنه ملف البرنامج هو نفسه الأصلي، وبعدين بيشيل عنه علامة "جاي من الإنترنت". الكود كامل بمجلد `source` إذا بدك تشوفه.
+**رسالة Windows:** البرنامج مو موقّع (ما إله شهادة مدفوعة)، فممكن Windows يحذّرك أول مرة. الكود كامل بمجلد `source` إذا بدك تشوفه.
+
+**إذا فشل التنصيب:** المنصّب بيرجّع كل شي متل ما كان، وبيكتب السبب بالنافذة. لا تطفّي Defender ولا تعمل استثناء. ابعت صورة النافذة، وصورة من **Windows Security > Protection history**.
 
 ## الإلغاء
 
-شغّل `Uninstall.cmd`. بيرجع شريط Windows وخلفيتك وإعداداتك القديمة. إذا حذفت المجلد اللي نزّلته، في نسخة منه هون:
+شغّل `Uninstall.cmd`. بيرجع شريط Windows وخلفيتك وإعداداتك القديمة. إذا كانت خلفيتك عرض صور متغيّر (Slideshow)، بترجع الصورة اللي كانت ظاهرة، والعرض بتشغّله من الإعدادات. إذا حذفت المجلد اللي نزّلته، في نسخة منه هون:
 
 `%LOCALAPPDATA%\Programs\Glass-Widgets\Uninstall.cmd`
 
@@ -60,7 +62,7 @@
 
 ## English
 
-A glass desktop for Windows 11 (64-bit). Download the ZIP, extract it, run `Install-Light.cmd` (weak PC) or `Install.cmd`. `Uninstall.cmd` takes everything back. The program is not signed; the installer checks its SHA-256 and then removes the "from the internet" mark from the copy it installs.
+A glass desktop for Windows 11 (64-bit). Download the ZIP, extract it, run `Install-Light.cmd` (weak PC) or `Install.cmd`. `Uninstall.cmd` takes everything back. The program is not signed, so Windows may warn about it. It installs itself for the current user without administrator rights or scripts, and takes everything back if a step fails. Do not turn off Windows Security for it.
 
 ## Credits and licence
 

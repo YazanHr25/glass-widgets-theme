@@ -23,6 +23,7 @@ mod overlay;
 mod pick;
 mod render;
 mod search;
+mod setup;
 mod sheets;
 mod state;
 mod surface;
@@ -49,6 +50,8 @@ const HELP: &str = "smooth [option]
   --notch       open or close the motion island, with the keyboard
   --notch-test  show a sample in it: call, music, download or message
   --forget      no longer start with Windows, and disconnect from Claude Code
+  --setup       install the theme for this user; --setup light is for weak computers
+  --remove      take that back
   --version";
 
 /// How long to wait for Explorer where there is nothing else to do.
@@ -58,7 +61,7 @@ fn main() {
     let args: Vec<String> = std::env::args().skip(1).collect();
     let arg = |i: usize| args.get(i).map_or("", |s| s.as_str());
     let first = arg(0);
-    if matches!(first, "--render" | "--help" | "-h" | "/?" | "--version") {
+    if matches!(first, "--render" | "--setup" | "--remove" | "--help" | "-h" | "/?" | "--version") {
         // A program without a console can still write to the one it was started from.
         let _ = unsafe { AttachConsole(ATTACH_PARENT_PROCESS) };
     }
@@ -83,6 +86,7 @@ fn main() {
             smooth_platform::glassed::restore();
             smooth_platform::deskicons::restore();
         }
+        "--setup" | "--remove" => std::process::exit(setup::run(first, arg(1) == "light")),
         "--quit" => {
             // Come back only when it is gone, so that whatever follows can start a new one.
             if let Some(pid) = win::call(win::Call::Quit) {

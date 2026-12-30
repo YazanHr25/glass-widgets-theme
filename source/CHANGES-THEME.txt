@@ -19,3 +19,8 @@ Changes made for this theme, on top of the ones in CHANGES.txt
 
 copyres.ps1 copies the icon and the manifest from one program file into another; it was used because the program was built
 with the GNU tools of Rust.
+
+2026-12-30
+- The program installs and removes the theme itself: --setup, --setup light and --remove (setup.rs, main.rs, wallpaper.rs,
+  apps.rs). Before, PowerShell scripts did it, and on one computer Windows refused to copy one of them. A step that fails
+  takes back all steps before it.
