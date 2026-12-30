@@ -1,0 +1,21 @@
+Changes made for this theme, on top of the ones in CHANGES.txt
+==============================================================
+
+2026-12-29 and 2026-12-30
+- Power buttons in the card with the clock, pressed twice (desk.rs, cards.rs, views/desk.rs, core/desk.rs).
+- After a while without key or mouse the screen goes black with a clock that moves (desk.rs, notch.rs, core/desk.rs).
+- The limits of Claude and Codex are asked of their own programs, and their signs open the apps (live.rs, usage.rs,
+  jobs.rs, views/bar.rs, views/widgets.rs).
+- An island for the graphics card (gpu.rs, stats.rs, views/bar.rs).
+- An order and a size of the bar of its own for the other screens (config.rs, layout.rs).
+- Start shows what is used most, what was opened last, and groups (start.rs, views/start.rs, apps.rs).
+- "Restart" restarts the PC without opening the programs again (util.rs, acts.rs).
+- Programs whose icon did not come to the bar are shown there all the same. For those, and only those, the switch
+  "show beside the clock" of Windows is set (missed.rs, tray.rs).
+- Riot Vanguard and the Riot Client never get a message from the widgets. A click on their icon shows the taskbar of
+  Windows, which goes again when the pointer has left it (tray.rs, taskbar.rs, app.rs, overlay.rs).
+- Steam on the bar has a menu of its own (views/menu.rs, acts.rs).
+- The logo has other colours (res/logo.png).
+
+copyres.ps1 copies the icon and the manifest from one program file into another; it was used because the program was built
+with the GNU tools of Rust.

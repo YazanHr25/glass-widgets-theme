@@ -1,0 +1,324 @@
+[general]
+language = "auto"
+name = ""
+size = "larger"
+replace_taskbar = true
+win_key = false
+alt_tab = false
+media_keys = true
+clips_key = true
+clock = "auto"
+week_starts_monday = true
+welcomed = true
+updates = false
+
+[look]
+theme = "auto"
+glass = "live"
+tint = 0.62
+accent = "#F78A42"
+font = ""
+style = "springy"
+speed = "normal"
+marquee = true
+album_colour = true
+shadow = true
+shadow_strength = 1.0
+glass_apps = [
+    "explorer",
+    "settings",
+    "menus",
+    "notepad",
+    "calculator",
+    "terminal",
+    "others",
+]
+glass_except = []
+glass_also = []
+glass_spring = false
+glass_behind = "wallpaper"
+glass_text = "balanced"
+
+[bar]
+edge = "bottom"
+order = ["gpu","cpu","search","pill","apps","memory","downloads","voice","ai","steam","status","show-desktop"]
+offered = 2
+combine = false
+groups = [[
+    "disk",
+    "memory",
+    "cpu",
+]]
+all_screens = true
+screens_off = []
+apps_on = "everywhere"
+floating_panels = false
+start_at = "apps"
+apps_in_middle = true
+shrink = true
+side_order = ["gpu","cpu","apps","memory","downloads","status"]
+side_size = 1.2
+shelf = "maximised"
+shelf_strength = 1.0
+shelf_colour = "app"
+shelf_tint = 1.0
+hide = "never"
+reserve_space = true
+icon_size = 26.0
+magnify = true
+middle_click_closes = false
+labels = true
+badges = true
+disk = "free"
+hidden_apps = []
+tray_pins = []
+tray_auto = true
+tray_off = []
+
+[bar.icons]
+
+[bar.device_names]
+
+[home]
+media = true
+timer = true
+stash = true
+todo = true
+notifications = true
+calendar = true
+focus_minutes = 25
+
+[weather]
+units = "celsius"
+
+[search]
+engine = "google"
+files = true
+recent = true
+all_apps = true
+tab = "apps"
+browser = ""
+window = "medium"
+
+[alerts]
+do_not_disturb = false
+in_pill = true
+codes = true
+seconds = 6
+agents = "off"
+shots = true
+muted = []
+island = false
+island_size = "auto"
+island_on = "active"
+island_speed = "smooth"
+
+[games]
+step_aside = true
+exes = []
+
+[switcher]
+style = "grid"
+reflections = true
+
+[feeds]
+github = ""
+calendars = []
+clipboard = false
+skip_secrets = true
+
+[ai]
+t3 = true
+claude = true
+codex = true
+sources = []
+number = "session"
+count = "used"
+detail = "numbers"
+warn = true
+
+[ai.accounts]
+
+[desktop]
+on = true
+lock = false
+icons = "hide"
+shown = "always"
+blur = true
+black = true
+icons_after = 1200
+
+[[desktop.items]]
+kind = "music"
+lock = false
+screen = ""
+anchor = "top-left"
+x = 160
+y = 3178
+size = "medium"
+smaller = 20
+style = "dark"
+text = ""
+file = ""
+seconds = false
+edited = 0
+
+[[desktop.items]]
+kind = "weather"
+lock = false
+screen = ""
+anchor = "top-left"
+x = 160
+y = 1734
+size = "medium"
+smaller = 20
+style = "dark"
+text = ""
+file = ""
+seconds = false
+edited = 0
+
+[[desktop.items]]
+kind = "title"
+lock = false
+screen = ""
+anchor = "top"
+x = 0
+y = 1900
+size = "medium"
+smaller = 0
+style = "plain"
+text = ""
+file = ""
+seconds = false
+edited = 0
+
+[[desktop.items]]
+kind = "clock"
+lock = false
+screen = ""
+anchor = "top-left"
+x = 160
+y = 290
+size = "medium"
+smaller = 20
+style = "dark"
+text = ""
+file = ""
+seconds = true
+edited = 0
+
+[[desktop.items]]
+kind = "todo"
+lock = false
+screen = ""
+anchor = "top-right"
+x = -1098
+y = 290
+size = "small"
+smaller = 0
+style = "dark"
+text = ""
+file = ""
+seconds = false
+edited = 0
+
+[[desktop.items]]
+kind = "calendar"
+lock = false
+screen = ""
+anchor = "top-right"
+x = -160
+y = 290
+size = "small"
+smaller = 0
+style = "dark"
+text = ""
+file = ""
+seconds = false
+edited = 0
+
+[[desktop.items]]
+kind = "note"
+lock = false
+screen = ""
+anchor = "top-right"
+x = -160
+y = 2077
+size = "medium"
+smaller = 0
+style = "dark"
+text = ""
+file = ""
+seconds = false
+edited = 0
+
+[[desktop.items]]
+kind = "weather"
+lock = true
+screen = ""
+anchor = "bottom-left"
+x = 500
+y = -900
+size = "medium"
+smaller = 0
+style = "dark"
+text = ""
+file = ""
+seconds = false
+edited = 0
+
+[[desktop.items]]
+kind = "calendar"
+lock = true
+screen = ""
+anchor = "bottom-right"
+x = -500
+y = -900
+size = "medium"
+smaller = 0
+style = "dark"
+text = ""
+file = ""
+seconds = false
+edited = 0
+
+[downloads]
+sources = [
+    "steam",
+    "epic",
+    "ea",
+    "ubisoft",
+    "battle-net",
+    "gog",
+    "store",
+    "browsers",
+]
+tell = true
+ring = false
+
+[notch]
+on = true
+show = [
+    "calls",
+    "voice",
+    "timer",
+    "agents",
+    "camera",
+    "downloads",
+    "music",
+    "events",
+    "messages",
+    "devices",
+    "charging",
+    "volume",
+]
+screens = "main"
+when = "always"
+seconds = 10
+hover = true
+bar_too = false
+games = false
+small = "icons"
+look = "black"
+size = 1.1
